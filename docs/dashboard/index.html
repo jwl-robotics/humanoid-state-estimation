@@ -37,7 +37,7 @@
                        links on the ESTIMATOR node + roadmap cards). Add future
                        sub-pages the same way.
 
-  Sources of truth: docs/DESIGN.md, docs/STAGE0_REVIEW.md, docs/STAGE1_ESKF_REVIEW.md,
+  Sources of truth: docs/DESIGN.md, docs/STAGE1_ESKF_REVIEW.md,
   docs/STAGE2_VIO_DESIGN.md, src/humanoid_state_estimation/{scene,walk,sensors,estimator,vision,vio}.py,
   data/walk_dataset.npz, data/loop_tracks.npz.
   ============================================================================
@@ -312,7 +312,7 @@
 <header>
   <div class="wrap">
     <div class="topline">
-      <span>humanoid-state-estimation <span style="color:var(--faint)">/</span> estimator console</span>
+      <span>robot-humanoid <span style="color:var(--faint)">/</span> estimator console</span>
       <span class="live"><span class="dot" style="vertical-align:1px"></span>&nbsp;SIM ONLINE&nbsp;·&nbsp;UPDATED <span id="updated">2026-07-21</span></span>
     </div>
     <h1><span class="tick">▍</span>HUMANOID STATE ESTIMATION</h1>
@@ -665,7 +665,7 @@
       <div class="mt"><div class="v">0.045<small>&#8201;m/s</small></div><div class="l">ESKF velocity RMSE (stage 1)</div><div class="s">the fused deliverable · run_estimator.py</div></div>
       <div class="mt"><div class="v">M=10</div><div class="l">seeds · NEES/NIS consistency harness</div><div class="s">per-block ANEES + NIS whiteness · caught the slip</div></div>
       <div class="mt"><div class="v">~1e-7</div><div class="l">FD check — every Jacobian verified</div><div class="s">stage-1 blocks · VIO fusion H to ~1e-10</div></div>
-      <div class="mt"><div class="v">0.56<small>&#8201;m/s</small></div><div class="l">sustained walk speed</div><div class="s">10–12 s runs · STAGE0_REVIEW</div></div>
+      <div class="mt"><div class="v">0.56<small>&#8201;m/s</small></div><div class="l">sustained walk speed</div><div class="s">10–12 s runs · Stage 0</div></div>
       <div class="mt warn"><div class="v">44<small>&#8201;% BW</small></div><div class="l">offloaded by torso support (crane)</div><div class="s">load-bearing dev stand-in · falls @ 0.74 s without</div></div>
       <div class="mt"><div class="v">~7<small>&#8201;mm</small></div><div class="l">foot slip per stance</div><div class="s">the stage-1 culprit — now estimated online as b<sub>c</sub></div></div>
       <div class="mt"><div class="v">27<small>&#8201;DOF</small></div><div class="l">articulated joints (incl. 2 passive toes)</div><div class="s">+ 6-DoF floating base · model</div></div>
@@ -728,8 +728,8 @@
 
   <footer>
     <b>provenance</b> — src/humanoid_state_estimation/{scene, walk, sensors, estimator, vision, vio, calib, embedded, timing, nav}.py · scripts/ ·
-    docs/DESIGN.md · docs/STAGE0_REVIEW.md · docs/STAGE1_ESKF_REVIEW.md · docs/STAGE2_VIO_DESIGN.md ·
-    docs/STAGE2_FRONTEND_DESIGN.md · docs/STAGE3_CALIB_DESIGN.md · docs/CAPSTONE_REVIEW.md ·
+    docs/DESIGN.md · docs/STAGE1_ESKF_REVIEW.md · docs/STAGE2_VIO_DESIGN.md ·
+    docs/STAGE2_FRONTEND_DESIGN.md · docs/STAGE3_CALIB_DESIGN.md · docs/SELF_REVIEW.md ·
     robot model + gait CSV vendored from the open Asimov humanoid platform (fetched, not redistributed)<br>
     <b>sub-pages</b> — <a href="stage0.html" style="color:var(--cyan);text-decoration:none">stage0</a> ·
     <a href="imu101.html" style="color:var(--cyan);text-decoration:none">imu101</a> ·
